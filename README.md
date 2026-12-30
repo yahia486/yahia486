@@ -12,6 +12,14 @@ I'm a cybersecurity major with an interest in information security and secure ap
 
 - Abu Dhabi University (2022–2025)
 
+## Security projects
+
+### [Authentication Log Analyzer](https://github.com/yahia486/auth-log-analyzer)
+A Python CLI that flags repeated failed logins within a configurable time window. Includes synthetic sample logs, unit tests, and GitHub Actions.
+
+### [File Integrity Monitor](https://github.com/yahia486/file-integrity-monitor)
+A Python CLI that compares SHA-256 baselines to detect added, removed, and modified files. Includes tests and documentation on protecting the baseline.
+
 ## Projects
 
 ### [Email Client](https://github.com/yahia486/email_client)
