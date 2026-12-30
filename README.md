@@ -14,6 +14,9 @@ I'm a cybersecurity major with an interest in information security and secure ap
 
 ## Security projects
 
+### [Email Header Triage](https://github.com/yahia486/email-header-triage)
+An offline Python CLI for reviewing sender and reply-to domains, recorded authentication results, and link indicators in .eml files. It never visits links and includes synthetic examples and tests.
+
 ### [Authentication Log Analyzer](https://github.com/yahia486/auth-log-analyzer)
 A Python CLI that flags repeated failed logins within a configurable time window. Includes synthetic sample logs, unit tests, and GitHub Actions.
 
