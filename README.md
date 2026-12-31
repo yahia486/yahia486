@@ -1,47 +1,28 @@
-# Hi, I'm Yahia Feknous 👋
+# Yahia Feknous
 
-I'm a cybersecurity major with an interest in information security and secure applications. I enjoy learning through hands-on projects and collaborating with teams.
-
-## Cybersecurity focus
-
-- Cybersecurity and information security
-- Understanding how applications handle and protect data
-- Learning secure application design through practical projects
-
-## Education
-
-- Abu Dhabi University (2022–2025)
+Final-year cybersecurity student at Abu Dhabi University, graduating in February 2027. I am interested in security operations and looking for a summer 2027 internship in the UAE or remote.
 
 ## Security projects
 
-### [Email Header Triage](https://github.com/yahia486/email-header-triage)
-An offline Python CLI for reviewing sender and reply-to domains, recorded authentication results, and link indicators in .eml files. It never visits links and includes synthetic examples and tests.
+| Project | What it does |
+| --- | --- |
+| [Agent Tripwire](https://github.com/yahia486/agent-tripwire) | A decoy website that tells people, crawlers, scanners and AI agents apart by the bait they take |
+| [Auth Log Analyzer](https://github.com/yahia486/auth-log-analyzer) | Finds password guessing in sshd logs and flags a login that succeeds during the attack |
+| [Email Header Triage](https://github.com/yahia486/email-header-triage) | Checks a suspicious .eml file offline for forged senders, failed authentication and misleading links |
+| [File Integrity Monitor](https://github.com/yahia486/file-integrity-monitor) | Detects added, removed and changed files with SHA-256 baselines |
 
-### [Authentication Log Analyzer](https://github.com/yahia486/auth-log-analyzer)
-A Python CLI that flags repeated failed logins within a configurable time window. Includes synthetic sample logs, unit tests, and GitHub Actions.
+All four use only the Python standard library, and their tests run on every push.
 
-### [File Integrity Monitor](https://github.com/yahia486/file-integrity-monitor)
-A Python CLI that compares SHA-256 baselines to detect added, removed, and modified files. Includes tests and documentation on protecting the baseline.
+## Team project
 
-## Projects
+[Email Client](https://github.com/yahia486/email_client): a desktop email app in Electron, React and TypeScript, built with a team during my internship at nanoVOLTZ (January to March 2026). The README lists what I worked on.
 
-### [Email Client](https://github.com/yahia486/email_client)
-A desktop email client with IMAP and SMTP integration. The project provides a practical context for exploring how applications handle mail accounts and data.
+## Education and training
 
-### Healthy Meal Planning Platform
-A team engineering project for planning healthy meals and sharing recipes. It includes a BMI calculator to personalize meal plans.
+- BSc Information Technology in Cybersecurity, Abu Dhabi University, 2022 to February 2027
+- TryHackMe SOC Level 1, in progress
+- Cisco Cybersecurity Essentials, Cisco CCNA: Introduction to Networks, Oracle Java Foundations
 
-### Travel Discovery Website
-A website for exploring global travel destinations and attractions.
+## Contact
 
-## Experience
-
-- **Engineering Project (2024)** — Collaborated on the meal planning platform, coordinated milestones, and discussed solutions with teammates.
-- **Social Media Volunteer (2024)** — Created and scheduled posts, engaged with followers, and supported online communities.
-- **Registration Volunteer, Abu Dhabi University event (2023)** — Helped with attendee check-in, event setup, and guest inquiries.
-
-## Strengths and languages
-
-Communication · Teamwork · Public speaking · Time management
-
-Fluent in Arabic and English.
+[LinkedIn](https://www.linkedin.com/in/yahiafeknous) · yahiafeknous@gmail.com · Arabic and English
