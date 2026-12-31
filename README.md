@@ -7,11 +7,12 @@ Final-year cybersecurity student at Abu Dhabi University, graduating in February
 | Project | What it does |
 | --- | --- |
 | [Agent Tripwire](https://github.com/yahia486/agent-tripwire) | A decoy website that tells people, crawlers, scanners and AI agents apart by the bait they take |
+| [Arabic Look-alikes](https://github.com/yahia486/arabic-lookalikes) | Finds Arabic names that imitate a trusted name with look-alike letters, hidden characters or changed dots |
 | [Auth Log Analyzer](https://github.com/yahia486/auth-log-analyzer) | Finds password guessing in sshd logs and flags a login that succeeds during the attack |
 | [Email Header Triage](https://github.com/yahia486/email-header-triage) | Checks a suspicious .eml file offline for forged senders, failed authentication and misleading links |
 | [File Integrity Monitor](https://github.com/yahia486/file-integrity-monitor) | Detects added, removed and changed files with SHA-256 baselines |
 
-All four use only the Python standard library, and their tests run on every push.
+All five use only the Python standard library, and their tests run on every push.
 
 ## Team project
 
